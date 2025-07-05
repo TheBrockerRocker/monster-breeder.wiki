@@ -14,6 +14,5 @@ This includes **both vanilla and modded entities,** with the ability for **add-o
 * Several **custom mobs,** including but not limited to:
   * The **Ender Creeper,** a creeper with the ability to **teleport**
   * The **Zombie Creeper,** a zombie with the ability to **throw TNT**
-* **Integrations** with other mods
-  * **JEI integration** for custom recipe types
+* **JEI and REI integration** for custom recipe types
 * An **easy to use** API for mod developers
