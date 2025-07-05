@@ -1,6 +1,6 @@
-[[Home]]
+# [[Home]]
 
 ## For Players
-* [[DNA Altar|Altar]]
+* [[DNA Altar|DNA-Altar]]
 ## For Developers
 * [[Getting Started|Getting-Started]]
